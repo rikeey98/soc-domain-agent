@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "project_id": "A",
+  "milestone": "ML2",
+  "policy_version": "demo-v1",
+  "items": [
+    {
+      "id": "C1",
+      "ip": "Camera",
+      "name": "검증 계획 승인",
+      "evidence": "pending_approval",
+      "issue": "DEMO-11",
+      "issue_state": "in_progress"
+    },
+    {
+      "id": "C2",
+      "ip": "Camera",
+      "name": "회귀 테스트 결과 등록",
+      "evidence": "registered",
+      "issue": "DEMO-12",
+      "issue_state": "closed"
+    },
+    {
+      "id": "C3",
+      "ip": "Display",
+      "name": "릴리스 노트 제출",
+      "evidence": "lookup_failed",
+      "issue": "DEMO-13",
+      "issue_state": "closed"
+    }
+  ],
+  "expected": {
+    "met": [
+      "C2"
+    ],
+    "unmet": [
+      "C1"
+    ],
+    "unknown": [
+      "C3"
+    ],
+    "decision": "hold",
+    "camera_remaining": [
+      "C1"
+    ]
+  }
+}
