@@ -1,0 +1,25 @@
+# Local credentials, database wallets and runtime configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.sso
+wallet/
+secrets/
+opencode.local.json*
+# Local documents, chat logs and exports
+private/
+local-data/
+exports/
+logs/
+*.log
+*.sqlite*
+*.db
+# Development
+.venv/
+__pycache__/
+.pytest_cache/
+.idea/
+.vscode/
